@@ -1908,7 +1908,8 @@
     "alignment": "Good",
     "class": [
       "Cleric",
-      "Fighter"
+      "Fighter",
+      "Rogue"
     ],
     "faction": [
       "Free Kingdoms"
@@ -106746,7 +106747,7 @@
       },
       {
         "set": "Epic Edition (EE)",
-        "setNumber": "58",
+        "setNumber": "109",
         "rarity": "Rare",
         "flavorText": "\"They almost believe that I am one of them.\"",
         "artist": "Jason Engle",
@@ -112361,7 +112362,8 @@
     ],
     "editions": [
       "4th Edition",
-      "Alliance"
+      "Alliance",
+      "Ancients"
     ],
     "printInfos": [
       {
@@ -135361,6 +135363,7 @@
       "Alliance",
       "Pre-Campaign"
     ],
+    "exclusivePromo": true,
     "printInfos": [
       {
         "set": "Hivemind (HM)",
@@ -169612,7 +169615,8 @@
     ],
     "editions": [
       "4th Edition",
-      "Alliance"
+      "Alliance",
+      "Ancients"
     ],
     "printInfos": [
       {
@@ -169654,7 +169658,8 @@
     ],
     "editions": [
       "4th Edition",
-      "Alliance"
+      "Alliance",
+      "Ancients"
     ],
     "printInfos": [
       {
