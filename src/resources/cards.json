@@ -86287,7 +86287,8 @@
     "level": 10,
     "editions": [
       "Campaign",
-      "Epic"
+      "Epic",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -100399,7 +100400,7 @@
       }
     ],
     "editions": [
-      "Pre-Campaign"
+      "Alliance"
     ],
     "errata": ".",
     "exclusivePromo": true,
@@ -115036,7 +115037,8 @@
       "Summoner"
     ],
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -135583,7 +135585,8 @@
     "armorClass": 4,
     "level": 13,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -135606,7 +135609,8 @@
     "armorClass": 2,
     "level": 13,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -139491,7 +139495,8 @@
       }
     ],
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -139574,7 +139579,8 @@
     ],
     "level": 12,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -140206,7 +140212,8 @@
       }
     ],
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -140229,7 +140236,8 @@
     "armorClass": 2,
     "level": 12,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -140978,7 +140986,8 @@
     ],
     "level": 15,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -141206,7 +141215,8 @@
     ],
     "level": 15,
     "editions": [
-      "4th Edition"
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
@@ -169951,6 +169961,10 @@
       {
         "name": "Unique"
       }
+    ],
+    "editions": [
+      "4th Edition",
+      "Alliance"
     ],
     "exclusivePromo": true,
     "printInfos": [
