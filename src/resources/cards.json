@@ -9869,7 +9869,7 @@
       "Ancients",
       "Campaign"
     ],
-    "errata": "Errata:\r\n-The first React should read \"React: Once per turn, after another character enters play and performs a React printed on himself: Chyre performs the same React.\"\r\n-The second React should read \"Spend React: After a character targets Chyre with a melee strike: Move Chyre back one rank. The strike is cancelled.\"",
+    "errata": "Erratum:\r\n-The first React should read \"React: Once per turn, after another character enters play and performs a React printed on himself: Chyre performs the same React.\"\r\n-The second React should read \"Spend React: After a character targets Chyre with a melee strike: Move Chyre back one rank. The strike is cancelled.\"",
     "printInfos": [
       {
         "set": "Sneak Attack (SA)",
@@ -19522,7 +19522,7 @@
       "Campaign",
       "Pre-Campaign"
     ],
-    "errata": "To cancel an action performed by a spent character, the character must have already been spent before he started to perform the action.\r\nIf it's used to cancel an item being equipped by a spent character, the item is discarded.\r\nIf this cancels a 'once per turn' action, the action is still considered to have been used for this turn (it just didn't have any effect).\r\nIf a spent character has a weapon and goes to equip another, Exhaustion will cancel the equipping action (causing the new weapon to be discarded), but the original weapon will remain equipped.",
+    "errata": "Rulings:\r\n-To cancel an action performed by a spent character, the character must have already been spent before he started to perform the action.\r\n-If it's used to cancel an item being equipped by a spent character, the item is discarded.\r\n-If this cancels a 'Once Per turn'/Limited action, the action is still considered to have been used for this turn (it just didn't have any effect).\r\n-If a spent character has a weapon and goes to equip another, Exhaustion will cancel the equipping action (causing the new weapon to be discarded), but the original weapon will remain equipped.",
     "printInfos": [
       {
         "set": "Campaign Edition (CE)",
@@ -46328,7 +46328,7 @@
   },
   {
     "name": "Children of Yscar",
-    "text": "If Children of Yscar is in your discard pile, you may spend a character of higher level in your army as an Order to put the Children of Yscar into your hand.",
+    "text": "If Children of Yscar is in your discard pile, you may spend a character in your army that is higher level than Children of Yscar as an Order to put the Children of Yscar into your hand.",
     "type": "Character",
     "alignment": "Evil",
     "class": [
@@ -46352,7 +46352,7 @@
       "Alliance",
       "Pre-Campaign"
     ],
-    "errata": "Erratum 2003/10/17: Its ability should read \"If Children of Yscar is in your discard pile, you may spend a character of higher level in your army as an Order to put the Children of Yscar into your hand.\"",
+    "errata": "Erratum: \r\n-Its ability should read \"If Children of Yscar is in your discard pile, you may spend a character in your army that is higher level than Children of Yscar as an Order to put the Children of Yscar into your hand.\"",
     "printInfos": [
       {
         "set": "Dominance (DOM)",
@@ -48717,7 +48717,7 @@
       "Ancients",
       "Pre-Campaign"
     ],
-    "errata": "Format Notes:\r\nAncients Format - Epic",
+    "errata": "Format Notes:\r\n-Ancients Format - Epic",
     "printInfos": [
       {
         "set": "Dominance (DOM)",
@@ -55564,7 +55564,7 @@
       "Ancients",
       "Pre-Campaign"
     ],
-    "errata": "ErratumL\r\n-The Sigil of Bonding will not prevent an item from destroying itself.",
+    "errata": "Erratum:\r\n-The Sigil of Bonding will not prevent an item from destroying itself.",
     "printInfos": [
       {
         "set": "Call to Arms (C2A)",
@@ -62739,7 +62739,7 @@
       "Alliance",
       "Pre-Campaign"
     ],
-    "errata": "Errata:\r\n-The Order should read \"Order: Perform an Order on an adjacent character as if it were printed on this character, paying all costs as necessary.\"\r\n-There's a React that should read \"React: Play when a React on an adjacent character could be performed as if it were printed on this character. Perform the action as if this character had that printed text.\"",
+    "errata": "Erratum:\r\n-The Order should read \"Order: Perform an Order on an adjacent character as if it were printed on this character, paying all costs as necessary.\"\r\n-There's a React that should read \"React: Play when a React on an adjacent character could be performed as if it were printed on this character. Perform the action as if this character had that printed text.\"",
     "printInfos": [
       {
         "set": "Siege (SG)",
@@ -79856,7 +79856,7 @@
       "Ancients",
       "Pre-Campaign"
     ],
-    "errata": "Erratum (date unknown): The react should read, \"React: Spend the Valorous Shield before an evil character makes a melee strike roll targeting this character: The strike is a critical failure.\"",
+    "errata": "Erratum: \r\n-The react should read, \"React: Spend the Valorous Shield before an evil character makes a melee strike roll targeting this character: The strike is a critical failure.\"",
     "printInfos": [
       {
         "set": "Assassin's Strike (AS)",
@@ -88475,7 +88475,7 @@
   },
   {
     "name": "Kringle's Bag",
-    "text": "React: After an item equipped by this character is discarded by another player's card effect, shuffle the item into your deck.\r\nOrder: Once per turn, if this bag is equipped to Christophe Kringle, reveal cards from the top of your deck until an item is revealed. Put the item into your hand, and shuffle the other cards back into the deck.",
+    "text": "React: After an item equipped by this character is destroyed by another player's card effect, shuffle the item into your deck.\r\nOrder: Once per turn, if this bag is equipped to Christophe Kringle, reveal cards from the top of your deck until an item is revealed. Put the item into your hand, and shuffle the other cards back into the deck.",
     "type": "Item",
     "class": [
       "Classless"
@@ -88491,7 +88491,7 @@
       "Ancients",
       "Pre-Campaign"
     ],
-    "errata": "Errata:\r\n-Its first React should read \"React: After an item equipped by this character is discarded by another player's card effect, shuffle the item into your deck.\"\r\n-Its second ability is an Order.",
+    "errata": "Erratum:\r\n-The first React should read \"React: After an item equipped by this character is destroyed by another player's card effect, shuffle the item into your deck.\"\r\n-The second ability is an Order.",
     "printInfos": [
       {
         "set": "Santa Slayer (SS)",
@@ -94714,7 +94714,7 @@
       "Ancients",
       "Epic"
     ],
-    "errata": "Errata:\r\n-The Spend Order should read \"Spend Order: Spend X clerics in your army: The next X + 1 times any character in play would suffer wounds this turn, reduce the wounds suffered by one.\"\r\n\r\nRulings:\r\n-Can reduce the wounds from Medusan Lord's Gambit, since it is an ongoing effect not a react.\r\n-A character only 'suffers wounds' once per wounding, even if multiple wounds are being inflicted. Thus, Soothing Aura will reduce the number inflicted by one, but will no longer negate all the wounds.",
+    "errata": "Erratum:\r\n-The Spend Order should read \"Spend Order: Spend X clerics in your army: The next X + 1 times any character in play would suffer wounds this turn, reduce the wounds suffered by one.\"\r\n\r\nRulings:\r\n-Can reduce the wounds from Medusan Lord's Gambit, since it is an ongoing effect not a react.\r\n-A character only 'suffers wounds' once per wounding, even if multiple wounds are being inflicted. Thus, Soothing Aura will reduce the number inflicted by one, but will no longer negate all the wounds.",
     "printInfos": [
       {
         "set": "Plane of Secrets (PS)",
@@ -95162,7 +95162,7 @@
       "Ancients",
       "Epic"
     ],
-    "errata": "In the event you are unable to discard cards from your hand (due to a card effect or having zero cards in hand), the action is still legal because discarding the cards is not a cost.",
+    "errata": "Rulings:\r\n-In the event you are unable to discard cards from your hand (due to a card effect or having zero cards in hand), the action is still legal because discarding the cards is not a cost.",
     "printInfos": [
       {
         "set": "Plane of Secrets (PS)",
@@ -100402,7 +100402,6 @@
     "editions": [
       "Alliance"
     ],
-    "errata": ".",
     "exclusivePromo": true,
     "printInfos": [
       {
@@ -108083,7 +108082,7 @@
       "Ancients",
       "Epic"
     ],
-    "errata": "The wound is suffered after the strike has completely resolved.\r\nThe melee strike uses the character's first strike as a base and is modified by items and/or any modifiers from other card effects.",
+    "errata": "Rulings:\r\n-The wound is suffered after the strike has completely resolved.\r\n-The melee strike uses the Ker'zath's first strike as a base and is modified by items and/or any modifiers from other card effects.",
     "printInfos": [
       {
         "set": "Light and Shadow (LS)",
@@ -122920,7 +122919,7 @@
       "Alliance",
       "Ancients"
     ],
-    "errata": "Format Notes:\r\nAncients Format - Reserved",
+    "errata": "Format Notes:\r\n-Ancients Format - Reserved",
     "printInfos": [
       {
         "set": "Crimson Coast (CC)",
@@ -127869,7 +127868,7 @@
   },
   {
     "name": "Sir Robert of Andover",
-    "text": "Your other [Freek] characters in this rank gain +2 ATK.\r\nOrder: Twice per turn: Target adjacent [Freek] character has an additional melee strike (base = target's primary ATK) while attacking this turn. If Sir Robert is in your first rank, the target may perform an Order.",
+    "text": "Your other [Free Kingdoms] characters in this rank gain +2 ATK.\r\nOrder: Twice per turn: Target adjacent [Free Kingdoms] character has an additional melee strike (base = target's primary ATK) while attacking this turn. If Sir Robert is in your first rank, the target may perform an Order.",
     "type": "Character",
     "subtype": [
       "Warlord"
@@ -127896,7 +127895,6 @@
       "Alliance",
       "Ancients"
     ],
-    "errata": "Errata:\r\n-He receives an additional Hit Point (4 HP total).\r\n-The Order should read \"Order: Twice per turn: Until end of turn, target adjacent Free Kingdoms has an additional melee strike (base = target's primary ATK) when he attacks. If Sir Robert is in the first rank the target may perform an order.\"",
     "printInfos": [
       {
         "set": "Box of Greed (BoG)",
@@ -129464,7 +129462,7 @@
       "Alliance",
       "Ancients"
     ],
-    "errata": "Errata:\r\n-The static text should read \"Your Deverenian Warlord gains +3 to initiative rolls.\"\r\n-The React should read \"React: Once per turn, after a Deverenian you control performs an order: You may perform a Decree.\"\r\n\r\nRulings:\r\n-The react is responding to a character performing an order, not 'you' as a player, so putting a character into play doesn't trigger it.",
+    "errata": "Erratum:\r\n-The static text should read \"Your Deverenian Warlord gains +3 to initiative rolls.\"\r\n-The React should read \"React: Once per turn, after a Deverenian you control performs an order: You may perform a Decree.\"\r\n\r\nRulings:\r\n-The react is responding to a character performing an order, not 'you' as a player, so putting a character into play doesn't trigger it.",
     "printInfos": [
       {
         "set": "Sands of Oblivion (SoO)",
