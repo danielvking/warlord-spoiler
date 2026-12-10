@@ -3474,6 +3474,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P122",
         "rarity": "Promo",
         "flavorText": "\"Grips differently, makes it easier to use.\"",
         "artist": "Adam Denton",
@@ -3831,6 +3832,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P110",
         "rarity": "Promo",
         "flavorText": "\"It's the hotseller of the season, though I have no idea why.\"",
         "artist": "Thomas Manning",
@@ -8180,6 +8182,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P124",
         "rarity": "Promo",
         "flavorText": "\"Makes you incredibly strong. And incredibly hungry afterwards.",
         "artist": "Kevin Wasden",
@@ -12929,6 +12932,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P14",
         "rarity": "Promo",
         "artist": "Cris Dornaus",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Blade+%26+Chain+(Treasure).jpg"
@@ -14190,7 +14194,7 @@
   },
   {
     "name": "Main Gauche",
-    "text": "Fighter and rogue only.",
+    "text": "Fighter and Rogue only.",
     "type": "Item",
     "class": [
       "Fighter",
@@ -14214,6 +14218,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P72",
         "rarity": "Promo",
         "flavorText": "\"That's what the fancy Deverenian lords call it. Nothing but a dagger in your left hand, really.\"",
         "artist": "Chris Dornaus",
@@ -15775,6 +15780,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P1",
         "rarity": "Promo",
         "flavorText": "\"Kul call it a toof pick, and you can't even lift it? Get out'a mah sight!\"\r\n- Grudurk",
         "artist": "Cris Dornaus",
@@ -16164,6 +16170,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P40",
         "rarity": "Promo",
         "flavorText": "\"Yes, it is a little but dented, but can you see the fine chiseling? Excellent workmanship I'd say.\"",
         "artist": "Cris Dornaus",
@@ -16406,6 +16413,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P48",
         "rarity": "Promo",
         "flavorText": "\"It cuts AND breaks the bone.\"\r\n- Sergeant Fulford",
         "artist": "Cris Dornaus",
@@ -16950,6 +16958,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P114",
         "rarity": "Promo",
         "flavorText": "\"One of the best. Of course every Dwarf remaining in this world will be at your heels.\"",
         "artist": "William O'Connor",
@@ -17531,6 +17540,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P44",
         "rarity": "Promo",
         "flavorText": "\"The only time I'd recommend to take them off is when a girl is trying to kiss you.\"",
         "artist": "Beth Trott",
@@ -17966,6 +17976,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P95",
         "rarity": "Promo",
         "flavorText": "\"Don't drop it at night - they are a pain to find again.\"",
         "artist": "Daniel Moenster",
@@ -63602,6 +63613,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P69",
         "rarity": "Promo",
         "flavorText": "\"If you ever want to be a proper knight, you'll need to Master this weapon.\"\r\n- Sir Magnus",
         "artist": "Cris Dornaus",
@@ -65419,6 +65431,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P20",
         "rarity": "Promo",
         "flavorText": "\"See those extra foulards attached to it? They show the strength of the wind and help you hit you target much more easily!\"",
         "artist": "Chris Seaman",
@@ -66854,7 +66867,7 @@
       },
       {
         "set": "4th Edition (4E)",
-        "setNumber": "276",
+        "setNumber": "P22",
         "rarity": "Promo",
         "flavorText": "\"You Want to lead your army to war? This, uff, heavy trinket will make it much more powerful - at a price, of course.\"",
         "artist": "Veronica V. Jones",
@@ -74951,7 +74964,7 @@
       },
       {
         "set": "4th Edition (4E)",
-        "setNumber": "285",
+        "setNumber": "P82",
         "rarity": "Promo",
         "flavorText": "\"The standard weapon of the dreaded Elite Hate Guard.\"",
         "artist": "Cris Dornaus",
@@ -78157,6 +78170,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P115",
         "rarity": "Promo",
         "flavorText": "\"It's a few fingers higher and wider than your usual one.\"",
         "artist": "Malcolm McClinton",
@@ -78790,7 +78804,7 @@
       },
       {
         "set": "4th Edition (4E)",
-        "setNumber": "82",
+        "setNumber": "P36",
         "rarity": "Promo",
         "flavorText": "\"Not easy to control, but then your enemy doesn't really have a chance to block it either\"\r\n-Sergeant Fulford",
         "artist": "Cris Dornaus",
@@ -80098,6 +80112,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P6",
         "rarity": "Promo",
         "flavorText": "\"It's been lost a long time. I wonder what Robert would give to have it back.\"\r\n-Keziah",
         "artist": "Storn Cook",
@@ -80358,6 +80373,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P23",
         "rarity": "Promo",
         "flavorText": "\"For the, err, cautious, it's a very good tradeoff.\"",
         "artist": "Cris Dornaus",
@@ -80622,6 +80638,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P35",
         "rarity": "Promo",
         "flavorText": "\"Most elegant weapons made of Starmetal, unusually cool to the touch. I love them.\"\r\n-The Lady of Pain",
         "artist": "Storn Cook",
@@ -80854,6 +80871,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P47",
         "rarity": "Promo",
         "flavorText": "\"Only to be wielded by the greatest of warchiefs, this weapon has been blessed by the totems.\"\r\n-Krun",
         "artist": "Storn Cook",
@@ -80899,6 +80917,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P50",
         "rarity": "Promo",
         "flavorText": "\"No Weapon bites deeper into rock than this. The proper weapon for a real hero.\"\r\n- King Alaric",
         "artist": "Storn Cook",
@@ -81061,6 +81080,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P65",
         "rarity": "Promo",
         "flavorText": "\"Made of the finest Brine Fiend Hide it's quite a bargain.\"",
         "artist": "Cris Dornaus",
@@ -81751,7 +81771,7 @@
   },
   {
     "name": "Short Sword",
-    "text": "Fighter and rogue only.",
+    "text": "Fighter and Rogue only.",
     "type": "Item",
     "class": [
       "Fighter",
@@ -81773,6 +81793,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P96",
         "rarity": "Promo",
         "flavorText": "\"Don't slash, it's much faster to stab with it!\" \r\n- Sergeant Fulford",
         "artist": "Cris Dornaus",
@@ -85838,6 +85859,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P27",
         "rarity": "Promo",
         "flavorText": "\"Yes, it folds very easily, like this. Err, or maybe like this. Or that way. Or Maybe...\"",
         "artist": "Cris Dornaus",
@@ -89442,6 +89464,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P3",
         "rarity": "Promo",
         "flavorText": "\"A tryst with your commander's daughter? This will get you in and out without him knowing a thing.\"",
         "artist": "Britt Martin",
@@ -91898,6 +91921,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P101",
         "rarity": "Promo",
         "flavorText": "\"Yes, you can use it just like a normal one. It just has a few extra pages.\"",
         "artist": "Cris Dornaus",
@@ -95522,6 +95546,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P125",
         "rarity": "Promo",
         "flavorText": "\"Do you actually believe Dragon's give their hide freely? Of course it has a price.\"",
         "artist": "Jim Pavelec",
@@ -169854,6 +169879,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P5",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Amethyst+Pendant+(Treasure).jpg"
@@ -169878,6 +169904,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P45",
         "rarity": "Promo",
         "artist": "Malcolm McClinton",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Gold+Coins+(Treasure).jpg"
@@ -169885,7 +169912,7 @@
     ]
   },
   {
-    "name": "Turquoise pendent",
+    "name": "Turquoise Pendant",
     "type": "Item",
     "class": [
       "Classless"
@@ -169902,6 +169929,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P119",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Turquoise+Pendant+(Treasure).jpg"
@@ -169926,6 +169954,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P120",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Turquoise+Ring+(Treasure).jpg"
@@ -170024,6 +170053,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P4",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Amethyst+Clasp.jpg"
@@ -170048,6 +170078,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P109",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Tear+of+Atiratu.jpg"
@@ -170073,6 +170104,7 @@
     "printInfos": [
       {
         "set": "4th Edition (4E)",
+        "setNumber": "P117",
         "rarity": "Promo",
         "artist": "Irene Bressel",
         "imageUrl": "https://images.theaccordlands.com/file/WarlordCards/Warlord+Card+Images/Promo/Turquoise+Bracelet.jpg"
